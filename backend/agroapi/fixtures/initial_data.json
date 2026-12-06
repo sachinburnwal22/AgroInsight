@@ -1,0 +1,1939 @@
+[
+{
+  "model": "agroapi.region",
+  "pk": 1,
+  "fields": {
+    "name": "Punjab",
+    "state": "Punjab",
+    "soil_type": "Alluvial",
+    "climate": "Humid Subtropical",
+    "key": "punjab",
+    "rainfall_range": "400-600 mm",
+    "season": "Rabi Season (Oct-March)",
+    "health_score": 92.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 2,
+  "fields": {
+    "name": "Haryana",
+    "state": "Haryana",
+    "soil_type": "Alluvial",
+    "climate": "Semi-Arid",
+    "key": "haryana",
+    "rainfall_range": "300-500 mm",
+    "season": "Rabi Season (Oct-March)",
+    "health_score": 88.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 3,
+  "fields": {
+    "name": "Uttar Pradesh",
+    "state": "Uttar Pradesh",
+    "soil_type": "Alluvial",
+    "climate": "Humid Subtropical",
+    "key": "uttar pradesh",
+    "rainfall_range": "600-1000 mm",
+    "season": "Kharif & Rabi",
+    "health_score": 85.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 4,
+  "fields": {
+    "name": "Madhya Pradesh",
+    "state": "Madhya Pradesh",
+    "soil_type": "Black",
+    "climate": "Tropical",
+    "key": "madhya pradesh",
+    "rainfall_range": "900-1200 mm",
+    "season": "Kharif Season",
+    "health_score": 78.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 5,
+  "fields": {
+    "name": "Maharashtra",
+    "state": "Maharashtra",
+    "soil_type": "Black",
+    "climate": "Tropical Wet & Dry",
+    "key": "maharashtra",
+    "rainfall_range": "400-2500 mm",
+    "season": "Kharif Dominant",
+    "health_score": 75.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 6,
+  "fields": {
+    "name": "Karnataka",
+    "state": "Karnataka",
+    "soil_type": "Red & Laterite",
+    "climate": "Tropical Monsoon",
+    "key": "karnataka",
+    "rainfall_range": "500-3000 mm",
+    "season": "Year-round",
+    "health_score": 82.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 7,
+  "fields": {
+    "name": "Tamil Nadu",
+    "state": "Tamil Nadu",
+    "soil_type": "Red",
+    "climate": "Tropical Wet & Dry",
+    "key": "tamil nadu",
+    "rainfall_range": "900-1200 mm",
+    "season": "Rabi (Winter)",
+    "health_score": 86.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 8,
+  "fields": {
+    "name": "Gujarat",
+    "state": "Gujarat",
+    "soil_type": "Black & Sandy",
+    "climate": "Semi-Arid",
+    "key": "gujarat",
+    "rainfall_range": "300-800 mm",
+    "season": "Kharif",
+    "health_score": 80.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 9,
+  "fields": {
+    "name": "West Bengal",
+    "state": "West Bengal",
+    "soil_type": "Alluvial",
+    "climate": "Tropical Monsoon",
+    "key": "west bengal",
+    "rainfall_range": "1500-2000 mm",
+    "season": "Kharif Dominant",
+    "health_score": 75.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 10,
+  "fields": {
+    "name": "Rajasthan",
+    "state": "Rajasthan",
+    "soil_type": "Sandy",
+    "climate": "Arid",
+    "key": "rajasthan",
+    "rainfall_range": "150-400 mm",
+    "season": "Kharif & Rabi",
+    "health_score": 65.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 11,
+  "fields": {
+    "name": "Andhra Pradesh",
+    "state": "Andhra Pradesh",
+    "soil_type": "Red & Alluvial",
+    "climate": "Tropical",
+    "key": "andhra pradesh",
+    "rainfall_range": "700-1000 mm",
+    "season": "Kharif & Rabi",
+    "health_score": 82.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 12,
+  "fields": {
+    "name": "Bihar",
+    "state": "Bihar",
+    "soil_type": "Alluvial",
+    "climate": "Humid Subtropical",
+    "key": "bihar",
+    "rainfall_range": "1000-1200 mm",
+    "season": "Kharif & Rabi",
+    "health_score": 70.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 13,
+  "fields": {
+    "name": "Assam",
+    "state": "Assam",
+    "soil_type": "Alluvial & Laterite",
+    "climate": "Tropical Monsoon",
+    "key": "assam",
+    "rainfall_range": "2000-2800 mm",
+    "season": "Year-round",
+    "health_score": 78.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 14,
+  "fields": {
+    "name": "Kerala",
+    "state": "Kerala",
+    "soil_type": "Laterite",
+    "climate": "Tropical Monsoon",
+    "key": "kerala",
+    "rainfall_range": "2500-3000 mm",
+    "season": "Year-round",
+    "health_score": 88.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.region",
+  "pk": 15,
+  "fields": {
+    "name": "Odisha",
+    "state": "Odisha",
+    "soil_type": "Red & Laterite",
+    "climate": "Tropical Monsoon",
+    "key": "odisha",
+    "rainfall_range": "1400-1600 mm",
+    "season": "Kharif",
+    "health_score": 74.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 1,
+  "fields": {
+    "name": "Wheat",
+    "water_requirement": 400.0,
+    "season": "rabi",
+    "why_grown": "Staple food crop with high demand; minimum support price ensures stable income",
+    "ideal_soil": "Alluvial & loamy soils are ideal for wheat cultivation",
+    "market_demand": "High domestic demand + export potential; food security focus",
+    "government_support": "MSP (Minimum Support Price) guaranteed by Government of India",
+    "emoji": "🌾",
+    "expected_yield": "30-35 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 2,
+  "fields": {
+    "name": "Rice",
+    "water_requirement": 1500.0,
+    "season": "kharif",
+    "why_grown": "Primary staple food; water availability supports cultivation",
+    "ideal_soil": "Loamy & clayey soils; good water retention capacity",
+    "market_demand": "Essential commodity with consistent domestic demand",
+    "government_support": "Assured procurement by government through FCI (Food Corporation of India)",
+    "emoji": "🍚",
+    "expected_yield": "50-60 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 3,
+  "fields": {
+    "name": "Cotton",
+    "water_requirement": 800.0,
+    "season": "kharif",
+    "why_grown": "Cash crop providing higher income than cereals",
+    "ideal_soil": "Black & loamy soils; moderate fertility requirements",
+    "market_demand": "Strong textile industry demand + international markets",
+    "government_support": "Guaranteed price through government monopoly procurement scheme",
+    "emoji": "🧵",
+    "expected_yield": "15-20 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 4,
+  "fields": {
+    "name": "Soybean",
+    "water_requirement": 850.0,
+    "season": "kharif",
+    "why_grown": "Emerging cash crop with high protein content and export potential",
+    "ideal_soil": "Well-drained black soils; nitrogen-fixing properties benefit soil health",
+    "market_demand": "Growing domestic demand + significant export markets",
+    "government_support": "Included in ISOPOM (Integrated Scheme of Oilseeds, Pulses, Maize)",
+    "emoji": "🌱",
+    "expected_yield": "20-25 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 5,
+  "fields": {
+    "name": "Pulses (Chickpea, Lentil)",
+    "water_requirement": 450.0,
+    "season": "rabi",
+    "why_grown": "Protein source for population; enriches soil with nitrogen",
+    "ideal_soil": "Black soils ideal; low fertility soils suitable for pulse cultivation",
+    "market_demand": "Essential protein source; vegetarian population demand",
+    "government_support": "MSP support; part of NFSM (National Food Security Mission)",
+    "emoji": "🫘",
+    "expected_yield": "18-22 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 6,
+  "fields": {
+    "name": "Sugarcane",
+    "water_requirement": 2000.0,
+    "season": "year-round",
+    "why_grown": "High-value cash crop; industrial demand for sugar production",
+    "ideal_soil": "Deep loamy & clayey soils with good water-holding capacity",
+    "market_demand": "Sugar industry + ethanol production emerging use",
+    "government_support": "Assured prices by sugar mills; cooperative support systems",
+    "emoji": "🍬",
+    "expected_yield": "80-100 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 7,
+  "fields": {
+    "name": "Groundnut",
+    "water_requirement": 500.0,
+    "season": "kharif",
+    "why_grown": "Oil-rich crop; drought tolerant; excellent for region's climate",
+    "ideal_soil": "Light & sandy loams; good drainage prevents waterlogging",
+    "market_demand": "Oil extraction + food industry; international export market",
+    "government_support": "ISOPOM scheme support for oilseed promotion",
+    "emoji": "🥜",
+    "expected_yield": "20-25 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 8,
+  "fields": {
+    "name": "Coffee",
+    "water_requirement": 2000.0,
+    "season": "year-round",
+    "why_grown": "Premium plantation crop; high value per hectare",
+    "ideal_soil": "Well-drained latosols & volcanic soils; rich organic matter",
+    "market_demand": "International market; premium pricing for specialty varieties",
+    "government_support": "Export promotion through APEDA",
+    "emoji": "☕",
+    "expected_yield": "1000-1500 kg/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 9,
+  "fields": {
+    "name": "Spices (Turmeric, Pepper)",
+    "water_requirement": 1800.0,
+    "season": "year-round",
+    "why_grown": "High-value horticulture; global demand for Indian spices",
+    "ideal_soil": "Well-drained loamy & laterite soils",
+    "market_demand": "Global demand; India world's largest producer & exporter",
+    "government_support": "MIDH (Mission for Integrated Development of Horticulture) support",
+    "emoji": "🌶️",
+    "expected_yield": "25-30 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 10,
+  "fields": {
+    "name": "Jute",
+    "water_requirement": 1800.0,
+    "season": "kharif",
+    "why_grown": "Traditional crop; ecological importance; natural fiber demand",
+    "ideal_soil": "Loamy & clayey alluvial soils; prone to flooding tolerated",
+    "market_demand": "Eco-friendly alternative to synthetic fibers; burlap bags demand",
+    "government_support": "Ministry support for sustainable natural fiber promotion",
+    "emoji": "🌾",
+    "expected_yield": "25-30 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 11,
+  "fields": {
+    "name": "Tea",
+    "water_requirement": 2000.0,
+    "season": "year-round",
+    "why_grown": "Premium plantation crop; climate perfectly suited",
+    "ideal_soil": "Well-drained laterite soils; acidic soils ideal",
+    "market_demand": "Global beverage market; India world's largest tea producer",
+    "government_support": "Tea Board support; export promotion initiatives",
+    "emoji": "🍵",
+    "expected_yield": "2000-2500 kg/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 12,
+  "fields": {
+    "name": "Jowar",
+    "water_requirement": 400.0,
+    "season": "kharif",
+    "why_grown": "Extremely drought tolerant. Sandy soil ideal. Low water needs.",
+    "ideal_soil": "Sandy, Loamy",
+    "market_demand": "Medium - Animal feed & food",
+    "government_support": "MSP support, Drought resilient crop",
+    "emoji": "🌾",
+    "expected_yield": "20-30 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 13,
+  "fields": {
+    "name": "Bajra",
+    "water_requirement": 350.0,
+    "season": "kharif",
+    "why_grown": "Highly drought resistant. Perfect for arid sandy soils.",
+    "ideal_soil": "Sandy, Sandy-Loam",
+    "market_demand": "Medium-High - Health food trend",
+    "government_support": "MSP: ₹2350/quintal",
+    "emoji": "🌾",
+    "expected_yield": "15-20 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 14,
+  "fields": {
+    "name": "Mustard",
+    "water_requirement": 350.0,
+    "season": "rabi",
+    "why_grown": "Perfectly suited for low rainfall. Winter crop for sandy soils.",
+    "ideal_soil": "Sandy, Well-drained",
+    "market_demand": "Very High - Oil industry",
+    "government_support": "MSP: ₹5900/quintal",
+    "emoji": "🌱",
+    "expected_yield": "15-20 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 15,
+  "fields": {
+    "name": "Coconut",
+    "water_requirement": 1500.0,
+    "season": "year-round",
+    "why_grown": "Perfect rainfall and soil conditions. Reliable income source.",
+    "ideal_soil": "Loamy, Sandy-Loam",
+    "market_demand": "Very High - Multiple uses",
+    "government_support": "Coconut Development Board schemes",
+    "emoji": "🥥",
+    "expected_yield": "60-80 nuts/tree/year",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.crop",
+  "pk": 16,
+  "fields": {
+    "name": "Vegetables (Mixed)",
+    "water_requirement": 600.0,
+    "season": "year-round",
+    "why_grown": "Perfect for small holdings. High income potential. Year-round production.",
+    "ideal_soil": "Loamy, Rich organic",
+    "market_demand": "Very High - Daily demand",
+    "government_support": "Horticulture Mission, Per drop more crop",
+    "emoji": "🥕",
+    "expected_yield": "200-300 quintals/hectare",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 1,
+  "fields": {
+    "region": 1,
+    "avg_land_size": 3.15,
+    "small_farmers_pct": 74.85,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 2,
+  "fields": {
+    "region": 2,
+    "avg_land_size": 2.68,
+    "small_farmers_pct": 71.43,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 3,
+  "fields": {
+    "region": 3,
+    "avg_land_size": 3.69,
+    "small_farmers_pct": 69.72,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 4,
+  "fields": {
+    "region": 4,
+    "avg_land_size": 1.13,
+    "small_farmers_pct": 62.81,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 5,
+  "fields": {
+    "region": 5,
+    "avg_land_size": 4.01,
+    "small_farmers_pct": 74.96,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 6,
+  "fields": {
+    "region": 6,
+    "avg_land_size": 1.44,
+    "small_farmers_pct": 71.78,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 7,
+  "fields": {
+    "region": 7,
+    "avg_land_size": 1.58,
+    "small_farmers_pct": 61.95,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 8,
+  "fields": {
+    "region": 8,
+    "avg_land_size": 4.79,
+    "small_farmers_pct": 59.76,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 9,
+  "fields": {
+    "region": 9,
+    "avg_land_size": 3.03,
+    "small_farmers_pct": 72.9,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 10,
+  "fields": {
+    "region": 10,
+    "avg_land_size": 0.77,
+    "small_farmers_pct": 80.42,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 11,
+  "fields": {
+    "region": 11,
+    "avg_land_size": 2.72,
+    "small_farmers_pct": 65.17,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 12,
+  "fields": {
+    "region": 12,
+    "avg_land_size": 4.57,
+    "small_farmers_pct": 76.93,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 13,
+  "fields": {
+    "region": 13,
+    "avg_land_size": 4.72,
+    "small_farmers_pct": 84.31,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 14,
+  "fields": {
+    "region": 14,
+    "avg_land_size": 2.43,
+    "small_farmers_pct": 57.97,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.landholding",
+  "pk": 15,
+  "fields": {
+    "region": 15,
+    "avg_land_size": 0.9,
+    "small_farmers_pct": 55.29,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 1,
+  "fields": {
+    "region": 1,
+    "type": "rain",
+    "coverage_percentage": 48.61,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 2,
+  "fields": {
+    "region": 1,
+    "type": "borewell",
+    "coverage_percentage": 60.83,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 3,
+  "fields": {
+    "region": 1,
+    "type": "borewell",
+    "coverage_percentage": 48.07,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 4,
+  "fields": {
+    "region": 2,
+    "type": "canal",
+    "coverage_percentage": 83.93,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 5,
+  "fields": {
+    "region": 2,
+    "type": "borewell",
+    "coverage_percentage": 50.28,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 6,
+  "fields": {
+    "region": 2,
+    "type": "rain",
+    "coverage_percentage": 54.56,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 7,
+  "fields": {
+    "region": 3,
+    "type": "rain",
+    "coverage_percentage": 43.49,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 8,
+  "fields": {
+    "region": 3,
+    "type": "rain",
+    "coverage_percentage": 69.08,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 9,
+  "fields": {
+    "region": 4,
+    "type": "borewell",
+    "coverage_percentage": 61.59,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 10,
+  "fields": {
+    "region": 4,
+    "type": "rain",
+    "coverage_percentage": 34.52,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 11,
+  "fields": {
+    "region": 5,
+    "type": "borewell",
+    "coverage_percentage": 50.97,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 12,
+  "fields": {
+    "region": 6,
+    "type": "rain",
+    "coverage_percentage": 26.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 13,
+  "fields": {
+    "region": 6,
+    "type": "rain",
+    "coverage_percentage": 20.06,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 14,
+  "fields": {
+    "region": 7,
+    "type": "borewell",
+    "coverage_percentage": 67.8,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 15,
+  "fields": {
+    "region": 7,
+    "type": "rain",
+    "coverage_percentage": 24.07,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 16,
+  "fields": {
+    "region": 8,
+    "type": "rain",
+    "coverage_percentage": 55.97,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 17,
+  "fields": {
+    "region": 8,
+    "type": "borewell",
+    "coverage_percentage": 48.41,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 18,
+  "fields": {
+    "region": 9,
+    "type": "borewell",
+    "coverage_percentage": 63.13,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 19,
+  "fields": {
+    "region": 9,
+    "type": "borewell",
+    "coverage_percentage": 69.07,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 20,
+  "fields": {
+    "region": 10,
+    "type": "rain",
+    "coverage_percentage": 61.25,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 21,
+  "fields": {
+    "region": 11,
+    "type": "borewell",
+    "coverage_percentage": 72.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 22,
+  "fields": {
+    "region": 11,
+    "type": "canal",
+    "coverage_percentage": 76.41,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 23,
+  "fields": {
+    "region": 12,
+    "type": "canal",
+    "coverage_percentage": 61.38,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 24,
+  "fields": {
+    "region": 12,
+    "type": "rain",
+    "coverage_percentage": 59.14,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 25,
+  "fields": {
+    "region": 13,
+    "type": "canal",
+    "coverage_percentage": 80.42,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 26,
+  "fields": {
+    "region": 14,
+    "type": "borewell",
+    "coverage_percentage": 70.27,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.irrigation",
+  "pk": 27,
+  "fields": {
+    "region": 15,
+    "type": "rain",
+    "coverage_percentage": 45.99,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 1,
+  "fields": {
+    "region": 1,
+    "crop": 1,
+    "area_percentage": 60.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 2,
+  "fields": {
+    "region": 1,
+    "crop": 2,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 3,
+  "fields": {
+    "region": 1,
+    "crop": 3,
+    "area_percentage": 10.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 4,
+  "fields": {
+    "region": 2,
+    "crop": 1,
+    "area_percentage": 50.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 5,
+  "fields": {
+    "region": 2,
+    "crop": 2,
+    "area_percentage": 20.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 6,
+  "fields": {
+    "region": 2,
+    "crop": 14,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 7,
+  "fields": {
+    "region": 3,
+    "crop": 1,
+    "area_percentage": 40.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 8,
+  "fields": {
+    "region": 3,
+    "crop": 6,
+    "area_percentage": 40.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 9,
+  "fields": {
+    "region": 3,
+    "crop": 2,
+    "area_percentage": 20.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 10,
+  "fields": {
+    "region": 4,
+    "crop": 4,
+    "area_percentage": 50.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 11,
+  "fields": {
+    "region": 4,
+    "crop": 1,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 12,
+  "fields": {
+    "region": 4,
+    "crop": 5,
+    "area_percentage": 20.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 13,
+  "fields": {
+    "region": 5,
+    "crop": 3,
+    "area_percentage": 40.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 14,
+  "fields": {
+    "region": 5,
+    "crop": 6,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 15,
+  "fields": {
+    "region": 5,
+    "crop": 4,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 16,
+  "fields": {
+    "region": 6,
+    "crop": 8,
+    "area_percentage": 40.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 17,
+  "fields": {
+    "region": 6,
+    "crop": 2,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 18,
+  "fields": {
+    "region": 6,
+    "crop": 9,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 19,
+  "fields": {
+    "region": 7,
+    "crop": 2,
+    "area_percentage": 50.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 20,
+  "fields": {
+    "region": 7,
+    "crop": 7,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 21,
+  "fields": {
+    "region": 7,
+    "crop": 6,
+    "area_percentage": 20.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 22,
+  "fields": {
+    "region": 8,
+    "crop": 3,
+    "area_percentage": 50.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 23,
+  "fields": {
+    "region": 8,
+    "crop": 7,
+    "area_percentage": 40.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 24,
+  "fields": {
+    "region": 8,
+    "crop": 1,
+    "area_percentage": 10.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 25,
+  "fields": {
+    "region": 9,
+    "crop": 2,
+    "area_percentage": 60.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 26,
+  "fields": {
+    "region": 9,
+    "crop": 10,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 27,
+  "fields": {
+    "region": 9,
+    "crop": 11,
+    "area_percentage": 10.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 28,
+  "fields": {
+    "region": 10,
+    "crop": 13,
+    "area_percentage": 50.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 29,
+  "fields": {
+    "region": 10,
+    "crop": 14,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 30,
+  "fields": {
+    "region": 10,
+    "crop": 1,
+    "area_percentage": 20.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 31,
+  "fields": {
+    "region": 11,
+    "crop": 2,
+    "area_percentage": 50.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 32,
+  "fields": {
+    "region": 11,
+    "crop": 3,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 33,
+  "fields": {
+    "region": 11,
+    "crop": 9,
+    "area_percentage": 20.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 34,
+  "fields": {
+    "region": 12,
+    "crop": 2,
+    "area_percentage": 50.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 35,
+  "fields": {
+    "region": 12,
+    "crop": 1,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 36,
+  "fields": {
+    "region": 12,
+    "crop": 16,
+    "area_percentage": 20.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 37,
+  "fields": {
+    "region": 13,
+    "crop": 11,
+    "area_percentage": 60.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 38,
+  "fields": {
+    "region": 13,
+    "crop": 2,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 39,
+  "fields": {
+    "region": 13,
+    "crop": 10,
+    "area_percentage": 10.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 40,
+  "fields": {
+    "region": 14,
+    "crop": 15,
+    "area_percentage": 50.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 41,
+  "fields": {
+    "region": 14,
+    "crop": 9,
+    "area_percentage": 30.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 42,
+  "fields": {
+    "region": 14,
+    "crop": 8,
+    "area_percentage": 20.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 43,
+  "fields": {
+    "region": 15,
+    "crop": 2,
+    "area_percentage": 70.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 44,
+  "fields": {
+    "region": 15,
+    "crop": 5,
+    "area_percentage": 20.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.croppingpattern",
+  "pk": 45,
+  "fields": {
+    "region": 15,
+    "crop": 10,
+    "area_percentage": 10.0,
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.shop",
+  "pk": 1,
+  "fields": {
+    "name": "BioGrow Fertilizers",
+    "category": "Fertilizer Store",
+    "description": "Premium organic and chemical crop nutrients.",
+    "position_x": -15.0,
+    "position_z": -10.0,
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.shop",
+  "pk": 2,
+  "fields": {
+    "name": "Astra Seeds",
+    "category": "Seed Store",
+    "description": "Certified high-yield crop seeds.",
+    "position_x": 15.0,
+    "position_z": -10.0,
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.shop",
+  "pk": 3,
+  "fields": {
+    "name": "Kisan Equipments",
+    "category": "Farming Tools",
+    "description": "Durable hand tools and heavy machinery.",
+    "position_x": -20.0,
+    "position_z": 15.0,
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.shop",
+  "pk": 4,
+  "fields": {
+    "name": "HydroFlow Systems",
+    "category": "Irrigation Equipment",
+    "description": "Efficient water distribution equipment.",
+    "position_x": 20.0,
+    "position_z": 15.0,
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.shop",
+  "pk": 5,
+  "fields": {
+    "name": "NutriFeed Corner",
+    "category": "Animal Feed Shop",
+    "description": "Premium cattle, poultry, and fish feed.",
+    "position_x": 0.0,
+    "position_z": -25.0,
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 1,
+  "fields": {
+    "shop": 1,
+    "name": "Urea Fertilizer (50kg Bag)",
+    "description": "High nitrogen content fertilizer designed to stimulate vegetative growth in crops like rice and wheat.",
+    "price": "350.00",
+    "stock": 47,
+    "image": "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-25T10:19:01.566Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 2,
+  "fields": {
+    "shop": 1,
+    "name": "NPK Nutrient Complex (25kg)",
+    "description": "Balanced Nitrogen, Phosphorus, and Potassium blend to promote root development and seed maturity.",
+    "price": "520.00",
+    "stock": 34,
+    "image": "https://images.unsplash.com/photo-1592595896551-12b371d546d5?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T16:47:57.339Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 3,
+  "fields": {
+    "shop": 1,
+    "name": "Organic Vermicompost (10kg)",
+    "description": "100% natural earthworm compost to improve soil aeration, structure, and water retention capacity.",
+    "price": "180.00",
+    "stock": 100,
+    "image": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 4,
+  "fields": {
+    "shop": 2,
+    "name": "Premium Basmati Rice Seeds (5kg)",
+    "description": "Grade-A aromatic Basmati rice seeds, disease-resistant and optimized for long grains.",
+    "price": "450.00",
+    "stock": 40,
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 5,
+  "fields": {
+    "shop": 2,
+    "name": "Hybrid Wheat Seeds (10kg)",
+    "description": "High-yield hybrid wheat seeds suitable for drylands and resistant to yellow rust.",
+    "price": "380.00",
+    "stock": 60,
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 6,
+  "fields": {
+    "shop": 2,
+    "name": "High-Yield Mustard Seeds (2kg)",
+    "description": "Certified mustard seeds with high oil content and excellent field adaptation.",
+    "price": "290.00",
+    "stock": 30,
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 7,
+  "fields": {
+    "shop": 3,
+    "name": "Ergonomic Steel Spade",
+    "description": "Heavy-duty agricultural spade with tempered steel blade and ash-wood handle.",
+    "price": "650.00",
+    "stock": 15,
+    "image": "https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 8,
+  "fields": {
+    "shop": 3,
+    "name": "Backpack Crop Sprayer (16L)",
+    "description": "Manual pressure backpack sprayer for pesticide, fungicide, and herbicide applications.",
+    "price": "1850.00",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1563514220-ea979fda5a18?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 9,
+  "fields": {
+    "shop": 4,
+    "name": "Drip Irrigation Starter Kit (0.5 Acre)",
+    "description": "Includes emitters, main lateral tubes, filters, pressure regulator, and connectors for precise watering.",
+    "price": "3200.00",
+    "stock": 8,
+    "image": "https://images.unsplash.com/photo-1535090486161-40c666874e44?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 10,
+  "fields": {
+    "shop": 4,
+    "name": "Submersible Water Pump (1 HP)",
+    "description": "High flow submersible water pump for borewells and open wells, rust-proof cast iron.",
+    "price": "4500.00",
+    "stock": 5,
+    "image": "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 11,
+  "fields": {
+    "shop": 5,
+    "name": "High-Protein Cattle Feed (50kg)",
+    "description": "Enriched with essential minerals and vitamins to maximize milk yield and support digestion.",
+    "price": "850.00",
+    "stock": 25,
+    "image": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.product",
+  "pk": 12,
+  "fields": {
+    "shop": 5,
+    "name": "Premium Poultry Starter Feed (25kg)",
+    "description": "Balanced nutrition mash feed designed for broiler chicks to support healthy growth phases.",
+    "price": "720.00",
+    "stock": 30,
+    "image": "https://images.unsplash.com/photo-1604848698030-c434ba08ece1?auto=format&fit=crop&w=600&q=80",
+    "created_at": "2026-11-24T05:29:33Z",
+    "updated_at": "2026-11-24T05:29:33Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 1,
+  "fields": {
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "description": "An initiative by the Government of India that provides up to ₹6,000 per year in three equal installments to all small and marginal farmers as minimum income support.",
+    "eligibility": "• All landholding farmers' families in the country having cultivable landholding in their names.\n• Excludes institutional landholders, government employees, and income tax payers.",
+    "benefits": "• Direct financial benefit of ₹6,000 per annum paid in three equal installments of ₹2,000 every four months directly into bank accounts.",
+    "apply_link": "https://pmkisan.gov.in/",
+    "state": "All India",
+    "category": "Farming Support",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 2,
+  "fields": {
+    "name": "PM Fasal Bima Yojana (PMFBY)",
+    "description": "A government-sponsored crop insurance scheme that integrates multiple stakeholders and provides insurance coverage against crop damage from natural disasters, pests, or diseases.",
+    "eligibility": "• All farmers, including sharecroppers and tenant farmers, growing notified crops in notified areas are eligible.\n• Compulsory for farmers who have taken crop loans (KCC) for notified crops.",
+    "benefits": "• Comprehensive risk cover from pre-sowing to post-harvest stages.\n• Low premium rates: Max 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
+    "apply_link": "https://pmfby.gov.in/",
+    "state": "All India",
+    "category": "Insurance",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 3,
+  "fields": {
+    "name": "Kisan Credit Card (KCC) Loan Scheme",
+    "description": "Provides farmers with timely access to credit for their cultivation and other needs (post-harvest, consumption, investment) at a very subsidized rate of interest.",
+    "eligibility": "• All farmers - individuals/joint borrowers who are owner cultivators.\n• Tenant farmers, oral lessees, and sharecroppers.\n• Self-Help Groups (SHGs) or Joint Liability Groups (JLGs) of farmers.",
+    "benefits": "• Short term credit limit up to ₹3 lakh at a low interest rate of 4% per annum (after prompt repayment subsidy).\n• Insurance coverage against accidental death or permanent disability up to ₹50,000.",
+    "apply_link": "https://www.sbi.co.in/web/personal-banking/loans/agriculture-rural-loans/kisan-credit-card",
+    "state": "All India",
+    "category": "Loan",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 4,
+  "fields": {
+    "name": "Soil Health Card Scheme",
+    "description": "Promotes organic fertilizers and crop-wise nutrient management. Farmers receive a card detailing their soil health (12 parameters) once every two years to guide fertilizer application.",
+    "eligibility": "• All landholding farmers across the country are eligible to have their soils tested and receive Soil Health Cards.",
+    "benefits": "• Free soil testing and recommendation on dosage of nutrients and fertilizers.\n• Enhances soil productivity and reduces excess fertilizer usage cost by 15-20%.",
+    "apply_link": "https://soilhealth.dac.gov.in/",
+    "state": "All India",
+    "category": "Farming Support",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 5,
+  "fields": {
+    "name": "PM Krishi Sinchayee Yojana (PMKSY) - Drip Irrigation Subsidy",
+    "description": "Focuses on improving water-use efficiency on farms (\"Per Drop More Crop\") through micro-irrigation systems (drip and sprinkler systems) with high financial support.",
+    "eligibility": "• Farmers who own agricultural land with a viable water source.\\n• Cooperative societies, member farmers of water user associations, and self-help groups.",
+    "benefits": "• Subsidies ranging from 45% up to 55% of the total system cost for small/marginal farmers.\\n• Central and state governments coordinate additional state-top-up subsidies.",
+    "apply_link": "https://pmksy.gov.in/",
+    "state": "All India",
+    "category": "Subsidy",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 6,
+  "fields": {
+    "name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+    "description": "A sub-component of Soil Health Management under National Mission for Sustainable Agriculture (NMSA) to promote organic farming in cluster-based models.",
+    "eligibility": "• Groups of farmers forming clusters of 50 or more holding a total of 50 acres of land.\\n• Individual small and marginal farmers integrated within clusters.",
+    "benefits": "• Financial assistance of ₹50,000 per hectare over 3 years, of which ₹31,000 (62%) is given directly for organic inputs (seeds, bio-fertilizers, bio-pesticides).",
+    "apply_link": "https://pgsindia-ncof.dac.gov.in/pkvy/index.aspx",
+    "state": "All India",
+    "category": "Organic",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 7,
+  "fields": {
+    "name": "Sub-Mission on Agricultural Mechanization (SMAM) - Tractor Subsidy",
+    "description": "Aims to increase the reach of farm mechanization to small and marginal farmers and in regions where availability of farm power is low.",
+    "eligibility": "• Small, marginal, SC/ST, and women farmers are prioritized.\\n• Must have valid land records and bank details.",
+    "benefits": "• 40% to 50% subsidy on purchase of tractors, rotavators, power tillers, laser land levelers, and custom hiring center machinery.",
+    "apply_link": "https://agrimachinery.nic.in/",
+    "state": "All India",
+    "category": "Subsidy",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 8,
+  "fields": {
+    "name": "Punjab Free Electricity for Tube-wells",
+    "description": "The Government of Punjab provides 100% free electricity to tube-wells used for agricultural irrigation to relieve Punjabi farmers of high farming operational costs.",
+    "eligibility": "• Resident farmers of Punjab owning registered agricultural land with active tube-well connections.",
+    "benefits": "• Complete waiver of electricity bills for tube-well operations, saving up to ₹40,000 per tube-well per year.",
+    "apply_link": "http://www.agriculture.punjab.gov.in/",
+    "state": "Punjab",
+    "category": "Subsidy",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 9,
+  "fields": {
+    "name": "Maharashtra Chhatrapati Shivaji Maharaj Shetkari Sanman Yojana (Crop Loan Waiver)",
+    "description": "Maharashtra state scheme to waive outstanding crop loans and agricultural loans for distressed farmers to reduce debts and farmer suicides.",
+    "eligibility": "• Resident farmers of Maharashtra with outstanding crop loans up to ₹1.5 lakh.",
+    "benefits": "• Direct loan waiver/clearance of up to ₹1.5 lakh. Non-defaulting farmers receive a prompt repayment bonus incentive of up to ₹25,000.",
+    "apply_link": "https://mjpsky.maharashtra.gov.in/",
+    "state": "Maharashtra",
+    "category": "Loan",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 10,
+  "fields": {
+    "name": "Uttar Pradesh Paradarshi Kisan Seva Yojana",
+    "description": "A digital gateway for UP farmers to register and claim direct benefit transfer (DBT) subsidies on certified seeds, agricultural equipment, bio-fertilizers, and crop defense kits.",
+    "eligibility": "• Farmers resident in Uttar Pradesh, registered on the state farmer portal with Aadhaar card validation.",
+    "benefits": "• 50% direct cash-back subsidy into bank accounts on high-quality hybrid seeds (wheat, paddy, pulses) and equipment.",
+    "apply_link": "http://upagriculture.com/",
+    "state": "Uttar Pradesh",
+    "category": "Subsidy",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 11,
+  "fields": {
+    "name": "Krishak Bandhu Scheme (West Bengal)",
+    "description": "A landmark scheme by the Government of West Bengal providing financial support to all recorded farmers and sharecroppers, alongside life insurance support.",
+    "eligibility": "• Resident farmers/sharecroppers of West Bengal aged between 18 and 60 years.",
+    "benefits": "• Assured grant of ₹10,000 per acre per year (paid in two installments: Kharif & Rabi).\\n• One-time death benefit of ₹2 lakh paid to families of deceased farmers.",
+    "apply_link": "https://krishakbandhu.wb.gov.in/",
+    "state": "West Bengal",
+    "category": "Farming Support",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.governmentscheme",
+  "pk": 12,
+  "fields": {
+    "name": "Cooperative Crop Loan Waiver Scheme (Tamil Nadu)",
+    "description": "Waiver of short-term crop loans outstanding with cooperative banks for farmers in Tamil Nadu to support them following cyclone/monsoon failures.",
+    "eligibility": "• Farmers who availed short-term crop loans from cooperative banks in Tamil Nadu.",
+    "benefits": "• Full waiver of outstanding principal and interest dues on eligible short-term crop loans.",
+    "apply_link": "https://www.tn.gov.in/",
+    "state": "Tamil Nadu",
+    "category": "Loan",
+    "created_at": "2026-11-24T05:29:12Z",
+    "updated_at": "2026-11-24T05:29:12Z"
+  }
+},
+{
+  "model": "agroapi.community",
+  "pk": 1,
+  "fields": {
+    "name": "North India Farmers",
+    "region": "North India",
+    "description": "A community for farmers in North India. Discuss wheat, mustard, and climate strategies.",
+    "created_at": "2026-11-24T05:29:31Z",
+    "updated_at": "2026-11-24T05:29:31Z"
+  }
+},
+{
+  "model": "agroapi.community",
+  "pk": 2,
+  "fields": {
+    "name": "South India Planters",
+    "region": "South India",
+    "description": "Connect with paddy, coffee, and spice growers from the southern states.",
+    "created_at": "2026-11-24T05:29:31Z",
+    "updated_at": "2026-11-24T05:29:31Z"
+  }
+},
+{
+  "model": "agroapi.community",
+  "pk": 3,
+  "fields": {
+    "name": "East India Cultivators",
+    "region": "East India",
+    "description": "Share knowledge on rice, jute, and tea cultivation in the eastern regions.",
+    "created_at": "2026-11-24T05:29:32Z",
+    "updated_at": "2026-11-24T05:29:32Z"
+  }
+},
+{
+  "model": "agroapi.community",
+  "pk": 4,
+  "fields": {
+    "name": "West India Growers",
+    "region": "West India",
+    "description": "A hub for cotton, groundnut, and sugarcane farmers from the west.",
+    "created_at": "2026-11-24T05:29:32Z",
+    "updated_at": "2026-11-24T05:29:32Z"
+  }
+},
+{
+  "model": "agroapi.community",
+  "pk": 5,
+  "fields": {
+    "name": "Central India Agriculturists",
+    "region": "Central India",
+    "description": "Discussions for soybean, pulses, and wheat farmers in the central belt.",
+    "created_at": "2026-11-24T05:29:32Z",
+    "updated_at": "2026-11-24T05:29:32Z"
+  }
+}
+]
