@@ -192,32 +192,92 @@ export default function CropAdvisorPage() {
     latitude: number,
     longitude: number
   ): Promise<WeatherSnapshot | null> => {
+    const parseSnapshot = (payload: any): WeatherSnapshot | null => {
+      if (!payload) return null;
+      const values = [
+        payload.temp,
+        payload.humidity,
+        payload.wind_speed,
+        payload.rain_chance,
+        payload.precipitation
+      ];
+      if (!values.every((value) => typeof value === "number" && Number.isFinite(value))) {
+        return null;
+      }
+      return {
+        temp: payload.temp,
+        humidity: payload.humidity,
+        wind_speed: payload.wind_speed,
+        rain_chance: payload.rain_chance,
+        precipitation: payload.precipitation
+      };
+    };
+
+    let backendFallback: WeatherSnapshot | null = null;
     try {
       const res = await axios.get(`${API_BASE_URL}/api/weather/live`, {
         params: { latitude, longitude }
       });
-      if (res.data.status !== "success") return null;
-      const values = [
-        res.data.temp,
-        res.data.humidity,
-        res.data.wind_speed,
-        res.data.rain_chance,
-        res.data.precipitation
-      ];
-      if (!values.every((value) => typeof value === "number" && Number.isFinite(value))) return null;
-      const snapshot: WeatherSnapshot = {
-        temp: res.data.temp,
-        humidity: res.data.humidity,
-        wind_speed: res.data.wind_speed,
-        rain_chance: res.data.rain_chance,
-        precipitation: res.data.precipitation
-      };
-      setWeather(snapshot);
-      return snapshot;
+      if (res.data?.status === "success") {
+        const snapshot = parseSnapshot(res.data);
+        if (snapshot) {
+          setWeather(snapshot);
+          return snapshot;
+        }
+      } else if (res.data?.status === "mock_success") {
+        backendFallback = parseSnapshot(res.data);
+      }
     } catch (err) {
-      console.error("Live weather fetch failed", err);
-      return null;
+      console.warn("Backend live weather fetch failed, trying direct Open-Meteo fallback", err);
     }
+
+    // Fallback: query Open-Meteo directly from the browser (avoids Render shared-IP rate limits)
+    try {
+      const meteoRes = await axios.get("https://api.open-meteo.com/v1/forecast", {
+        params: {
+          latitude,
+          longitude,
+          current_weather: "true",
+          hourly: "relative_humidity_2m,precipitation_probability,precipitation",
+          timezone: "auto"
+        },
+        timeout: 8000
+      });
+      const current = meteoRes.data?.current_weather;
+      const hourly = meteoRes.data?.hourly;
+      if (current && hourly?.time?.length) {
+        const currentMs = new Date(current.time).getTime();
+        let bestIdx = 0;
+        let bestDiff = Infinity;
+        for (let i = 0; i < hourly.time.length; i++) {
+          const diff = Math.abs(new Date(hourly.time[i]).getTime() - currentMs);
+          if (diff < bestDiff) {
+            bestDiff = diff;
+            bestIdx = i;
+          }
+        }
+        const snapshot = parseSnapshot({
+          temp: Number(current.temperature),
+          wind_speed: Number(current.windspeed),
+          humidity: Number(hourly.relative_humidity_2m?.[bestIdx]),
+          rain_chance: Number(hourly.precipitation_probability?.[bestIdx]),
+          precipitation: Number(hourly.precipitation?.[bestIdx])
+        });
+        if (snapshot) {
+          setWeather(snapshot);
+          return snapshot;
+        }
+      }
+    } catch (err) {
+      console.warn("Direct Open-Meteo fallback failed", err);
+    }
+
+    if (backendFallback) {
+      setWeather(backendFallback);
+      return backendFallback;
+    }
+
+    return null;
   };
 
   // Weather Threat and AI advice Fetcher
