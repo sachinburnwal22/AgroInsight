@@ -80,6 +80,7 @@ export const MultiplayerProvider = ({ children }: { children: React.ReactNode })
   const localStreamRef = useRef<MediaStream | null>(null);
   const remoteAudioRef = useRef<HTMLAudioElement | null>(null);
   const activeRoomIdRef = useRef<string | null>(null);
+  const iceCandidateQueueRef = useRef<RTCIceCandidateInit[]>([]);
 
   // Connect to Socket server when user logs in
   useEffect(() => {
@@ -425,16 +426,105 @@ export const MultiplayerProvider = ({ children }: { children: React.ReactNode })
   // -------------------------------------------------------------
   // WebRTC VOICE CALLING P2P PROTOCOL
   // -------------------------------------------------------------
+  const getIceServers = (): RTCIceServer[] => {
+    const servers: RTCIceServer[] = [
+      { urls: "stun:stun.l.google.com:19302" },
+      { urls: "stun:stun1.l.google.com:19302" },
+      { urls: "stun:stun2.l.google.com:19302" }
+    ];
+    if (process.env.NEXT_PUBLIC_TURN_URL) {
+      servers.push({
+        urls: process.env.NEXT_PUBLIC_TURN_URL,
+        username: process.env.NEXT_PUBLIC_TURN_USERNAME || undefined,
+        credential: process.env.NEXT_PUBLIC_TURN_CREDENTIAL || undefined
+      });
+    }
+    return servers;
+  };
+
+  const ensureRemoteAudioElement = () => {
+    if (typeof document !== "undefined" && !remoteAudioRef.current) {
+      const audio = document.createElement("audio");
+      audio.autoplay = true;
+      audio.setAttribute("playsinline", "true");
+      audio.style.display = "none";
+      document.body.appendChild(audio);
+      remoteAudioRef.current = audio;
+    }
+  };
+
+  const flushIceCandidateQueue = async (pc: RTCPeerConnection) => {
+    const queued = iceCandidateQueueRef.current.splice(0);
+    for (const candidate of queued) {
+      try {
+        await pc.addIceCandidate(new RTCIceCandidate(candidate));
+      } catch (err) {
+        console.warn("Error flushing queued ICE candidate", err);
+      }
+    }
+  };
+
+  const createPeerConnection = (
+    currentSocket: Socket,
+    roomId: string,
+    targetSocketId: string
+  ): RTCPeerConnection => {
+    ensureRemoteAudioElement();
+    const pc = new RTCPeerConnection({ iceServers: getIceServers() });
+
+    if (localStreamRef.current) {
+      localStreamRef.current.getTracks().forEach((track) => {
+        pc.addTrack(track, localStreamRef.current!);
+      });
+    } else {
+      // Allow receiving partner audio even if local microphone is unavailable
+      pc.addTransceiver("audio", { direction: "recvonly" });
+    }
+
+    pc.ontrack = (event) => {
+      console.log("WebRTC: Remote audio track received");
+      ensureRemoteAudioElement();
+      if (remoteAudioRef.current) {
+        remoteAudioRef.current.srcObject = event.streams[0] || new MediaStream([event.track]);
+        remoteAudioRef.current.play().catch(() => {});
+        setWebrtcConnected(true);
+        toast.success("Voice connection established!");
+      }
+    };
+
+    pc.onicecandidate = (event) => {
+      if (event.candidate) {
+        currentSocket.emit("webrtc_signal", {
+          roomId,
+          targetId: targetSocketId,
+          signal: { candidate: event.candidate },
+          senderId: currentSocket.id || ""
+        });
+      }
+    };
+
+    pc.onconnectionstatechange = () => {
+      if (pc.connectionState === "connected") {
+        setWebrtcConnected(true);
+      } else if (
+        pc.connectionState === "failed" ||
+        pc.connectionState === "disconnected" ||
+        pc.connectionState === "closed"
+      ) {
+        setWebrtcConnected(false);
+        if (pc.connectionState === "failed" && peerConnectionRef.current === pc) {
+          pc.close();
+          peerConnectionRef.current = null;
+        }
+      }
+    };
+
+    return pc;
+  };
+
   const setupVoiceCall = async (currentSocket: Socket, roomId: string) => {
     try {
-      // Create background audio tag if it doesn't exist
-      if (typeof document !== "undefined" && !remoteAudioRef.current) {
-        const audio = document.createElement("audio");
-        audio.autoplay = true;
-        audio.style.display = "none";
-        document.body.appendChild(audio);
-        remoteAudioRef.current = audio;
-      }
+      ensureRemoteAudioElement();
 
       // Pre-request microphone stream for early permission prompt
       if (!localStreamRef.current) {
@@ -442,8 +532,8 @@ export const MultiplayerProvider = ({ children }: { children: React.ReactNode })
         localStreamRef.current = stream;
       }
     } catch (err) {
-      console.warn("Microphone access denied or audio device not found. Falling back to text chat only.", err);
-      toast.warning("Mic access denied. Voice call disabled, text chat remains active.");
+      console.warn("Microphone access denied or audio device not found. Falling back to text chat / listen-only.", err);
+      toast.warning("Mic access unavailable. You can still listen and use text chat.");
     }
   };
 
@@ -451,69 +541,36 @@ export const MultiplayerProvider = ({ children }: { children: React.ReactNode })
     try {
       if (peerConnectionRef.current) return; // Already initialized
 
-      console.log(`WebRTC: Initiating peer connection with ${peerSocketId}`);
+      // Determine who is caller (lexicographically smaller socket ID)
+      const isCaller = (currentSocket.id || "") < peerSocketId;
+      if (!isCaller) {
+        console.log(`WebRTC: Acting as callee for ${peerSocketId}, waiting for offer...`);
+        return;
+      }
 
-      // Ensure local stream is active
+      console.log(`WebRTC: Initiating peer connection as caller with ${peerSocketId}`);
+
       if (!localStreamRef.current) {
         try {
           localStreamRef.current = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
         } catch (err) {
-          console.warn("Could not acquire microphone stream", err);
-          return;
+          console.warn("Could not acquire microphone stream, continuing listen-only", err);
         }
       }
 
-      const pc = new RTCPeerConnection({
-        iceServers: [{ urls: "stun:stun.l.google.com:19302" }]
-      });
+      if (peerConnectionRef.current) return;
 
-      // Add local stream tracks to WebRTC connection
-      if (localStreamRef.current) {
-        localStreamRef.current.getTracks().forEach((track) => {
-          pc.addTrack(track, localStreamRef.current!);
-        });
-      }
-
-      // Listen for remote audio track
-      pc.ontrack = (event) => {
-        console.log("WebRTC: Remote audio track received");
-        if (remoteAudioRef.current && event.streams[0]) {
-          remoteAudioRef.current.srcObject = event.streams[0];
-          setWebrtcConnected(true);
-          toast.success("Voice connection established!");
-        }
-      };
-
-      // Send local ICE candidates to peer
-      pc.onicecandidate = (event) => {
-        if (event.candidate) {
-          currentSocket.emit("webrtc_signal", {
-            roomId,
-            targetId: peerSocketId,
-            signal: { candidate: event.candidate },
-            senderId: currentSocket.id || ""
-          });
-        }
-      };
-
-      // Determine who is caller (lexicographically smaller socket ID)
-      const isCaller = (currentSocket.id || "") < peerSocketId;
-
-      if (isCaller) {
-        console.log("WebRTC: Acting as caller, creating offer...");
-        const offer = await pc.createOffer();
-        await pc.setLocalDescription(offer);
-        currentSocket.emit("webrtc_signal", {
-          roomId,
-          targetId: peerSocketId,
-          signal: pc.localDescription,
-          senderId: currentSocket.id || ""
-        });
-      } else {
-        console.log("WebRTC: Acting as callee, waiting for offer...");
-      }
-
+      const pc = createPeerConnection(currentSocket, roomId, peerSocketId);
       peerConnectionRef.current = pc;
+
+      const offer = await pc.createOffer();
+      await pc.setLocalDescription(offer);
+      currentSocket.emit("webrtc_signal", {
+        roomId,
+        targetId: peerSocketId,
+        signal: pc.localDescription,
+        senderId: currentSocket.id || ""
+      });
     } catch (err) {
       console.warn("Failed to instantiate RTCPeerConnection", err);
     }
@@ -521,62 +578,38 @@ export const MultiplayerProvider = ({ children }: { children: React.ReactNode })
 
   const handleOfferReceived = async (currentSocket: Socket, offer: any, senderId: string) => {
     try {
-      if (peerConnectionRef.current) return; // Already established
+      if (peerConnectionRef.current) {
+        if (peerConnectionRef.current.signalingState === "stable") return;
+        peerConnectionRef.current.close();
+        peerConnectionRef.current = null;
+      }
 
       console.log(`WebRTC: Offer received from ${senderId}, acting as callee...`);
 
-      // Ensure local stream is active
       if (!localStreamRef.current) {
         try {
           localStreamRef.current = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
         } catch (err) {
-          console.warn("Could not acquire microphone stream on offer receipt", err);
-          return;
+          console.warn("Could not acquire microphone stream on offer receipt, continuing listen-only", err);
         }
       }
 
-      const pc = new RTCPeerConnection({
-        iceServers: [{ urls: "stun:stun.l.google.com:19302" }]
-      });
-
-      if (localStreamRef.current) {
-        localStreamRef.current.getTracks().forEach((track) => {
-          pc.addTrack(track, localStreamRef.current!);
-        });
-      }
-
-      pc.ontrack = (event) => {
-        console.log("WebRTC: Remote audio track received (Guest)");
-        if (remoteAudioRef.current && event.streams[0]) {
-          remoteAudioRef.current.srcObject = event.streams[0];
-          setWebrtcConnected(true);
-          toast.success("Voice connection established!");
-        }
-      };
-
-      pc.onicecandidate = (event) => {
-        if (event.candidate) {
-          currentSocket.emit("webrtc_signal", {
-            roomId: activeRoomIdRef.current || "",
-            targetId: senderId,
-            signal: { candidate: event.candidate },
-            senderId: currentSocket.id || ""
-          });
-        }
-      };
+      const roomId = activeRoomIdRef.current || "";
+      const pc = createPeerConnection(currentSocket, roomId, senderId);
+      peerConnectionRef.current = pc;
 
       await pc.setRemoteDescription(new RTCSessionDescription(offer));
+      await flushIceCandidateQueue(pc);
+
       const answer = await pc.createAnswer();
       await pc.setLocalDescription(answer);
 
       currentSocket.emit("webrtc_signal", {
-        roomId: activeRoomIdRef.current || "",
+        roomId,
         targetId: senderId,
         signal: pc.localDescription,
         senderId: currentSocket.id || ""
       });
-
-      peerConnectionRef.current = pc;
     } catch (err) {
       console.warn("Error handling offer", err);
     }
@@ -584,8 +617,10 @@ export const MultiplayerProvider = ({ children }: { children: React.ReactNode })
 
   const handleAnswerReceived = async (answer: any) => {
     try {
-      if (peerConnectionRef.current) {
-        await peerConnectionRef.current.setRemoteDescription(new RTCSessionDescription(answer));
+      const pc = peerConnectionRef.current;
+      if (pc && pc.signalingState === "have-local-offer") {
+        await pc.setRemoteDescription(new RTCSessionDescription(answer));
+        await flushIceCandidateQueue(pc);
       }
     } catch (err) {
       console.warn("Error handling answer", err);
@@ -594,8 +629,13 @@ export const MultiplayerProvider = ({ children }: { children: React.ReactNode })
 
   const handleIceCandidateReceived = async (signal: any) => {
     try {
-      if (peerConnectionRef.current) {
-        await peerConnectionRef.current.addIceCandidate(new RTCIceCandidate(signal.candidate));
+      const candidate = signal?.candidate;
+      if (!candidate) return;
+      const pc = peerConnectionRef.current;
+      if (pc && pc.remoteDescription) {
+        await pc.addIceCandidate(new RTCIceCandidate(candidate));
+      } else {
+        iceCandidateQueueRef.current.push(candidate);
       }
     } catch (err) {
       console.warn("Error handling ice candidate", err);
@@ -618,6 +658,7 @@ export const MultiplayerProvider = ({ children }: { children: React.ReactNode })
 
   const closeWebRTC = () => {
     setWebrtcConnected(false);
+    iceCandidateQueueRef.current = [];
     
     if (peerConnectionRef.current) {
       peerConnectionRef.current.close();

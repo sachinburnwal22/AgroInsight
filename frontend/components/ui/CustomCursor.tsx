@@ -59,26 +59,26 @@ export default function CustomCursor() {
   return (
     <>
       <motion.div
-        className="fixed top-0 left-0 w-4 h-4 bg-primary/80 rounded-full pointer-events-none z-[9999] mix-blend-screen shadow-[0_0_15px_rgba(0,208,132,0.6)]"
+        className="fixed top-0 left-0 w-3.5 h-3.5 bg-primary rounded-full pointer-events-none z-[2147483647] shadow-[0_0_12px_rgba(0,208,132,0.85)] border border-black/40"
         style={{
           x: springX,
           y: springY,
           translateX: "-50%",
           translateY: "-50%",
-          scale: isHovered ? 0 : 1,
+          scale: isHovered ? 0.65 : 1,
           opacity: isVisible ? 1 : 0,
         }}
       />
       <motion.div
-        className="fixed top-0 left-0 w-10 h-10 border border-primary/50 rounded-full pointer-events-none z-[9998] transition-colors"
+        className="fixed top-0 left-0 w-9 h-9 border border-primary/70 rounded-full pointer-events-none z-[2147483646] transition-colors"
         style={{
           x: springX,
           y: springY,
           translateX: "-50%",
           translateY: "-50%",
-          scale: isHovered ? 1.5 : 1,
-          backgroundColor: isHovered ? "rgba(0, 208, 132, 0.1)" : "transparent",
-          borderColor: isHovered ? "rgba(0, 208, 132, 0.8)" : "rgba(0, 208, 132, 0.4)",
+          scale: isHovered ? 1.45 : 1,
+          backgroundColor: isHovered ? "rgba(0, 208, 132, 0.14)" : "transparent",
+          borderColor: isHovered ? "rgba(0, 208, 132, 0.95)" : "rgba(0, 208, 132, 0.45)",
           opacity: isVisible ? 1 : 0,
         }}
       />
